@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Una sorpresa para ti ❤️</title>
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #173d35;
+  color: #f8ecd5;
+  font-family: Georgia, serif;
+  text-align: center;
+  padding: 25px 16px;
+}
+
+.container {
+  max-width: 480px;
+  margin: 25px auto;
+  padding: 25px 20px;
+  border: 1px solid #c5a66b;
+  border-radius: 20px;
+  background: #20483e;
+  box-shadow: 0 10px 35px #071c18;
+}
+
+h1 {
+  color: #e7cc91;
+  font-size: 32px;
+}
+
+h2 { color: #f3dfb7; }
+
+button {
+  background: #d7bd83;
+  color: #173d35;
+  border: none;
+  padding: 16px 25px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 20px;
+}
+
+#regalo { display: none; }
+
+.foto {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #34594d;
+}
+
+.fecha {
+  font-size: 23px;
+  color: #e7cc91;
+  font-weight: bold;
+}
+
+.dedicatoria {
+  font-size: 25px;
+  color: #e7cc91;
+  font-style: italic;
+  margin-top: 30px;
+}
+
+.corazon {
+  font-size: 35px;
+  margin: 15px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <div id="inicio">
+    <div class="corazon">❤️</div>
+    <h1>¡Tengo una sorpresa para ti!</h1>
+    <p>Porque te mereces algo muy especial...</p>
+    <button onclick="abrirRegalo()">
+      Abrir mi regalo ❤️
+    </button>
+  </div>
+
+  <div id="regalo">
+    <h1>VALE REGALO</h1>
+    <div class="corazon">🎁</div>
+
+    <h2>Una escapada romántica</h2>
+
+    <img class="foto"
+      src="FOTO_SUITE_AQUI.jpg"
+      alt="Suite romántica con jacuzzi">
+
+    <h2>Una noche de hotel en Andalucía</h2>
+
+    <p class="fecha">
+      30 - 31 de enero de 2027
+    </p>
+
+    <p>Destino: ¡El lugar de Andalucía que tú quieras!</p>
+
+    <hr style="border-color:#c5a66b">
+
+    <div class="dedicatoria">
+      ¡Una fuerza aún más imparable!
+    </div>
+
+    <p>
+      Porque juntos todavía nos quedan
+      muchísimas aventuras por vivir.
+    </p>
+
+    <div class="corazon">❤️🥂❤️</div>
+    <p>Con todo mi amor.</p>
+  </div>
+</div>
+
+<script>
+function abrirRegalo() {
+  document.getElementById("inicio").style.display = "none";
+  document.getElementById("regalo").style.display = "block";
+}
+</script>
+</body>
+</html>
